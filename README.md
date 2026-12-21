@@ -1,2 +1,2 @@
 # python-learning
-Python learning journey (optional)
+Python learning journey
